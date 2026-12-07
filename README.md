@@ -1,6 +1,6 @@
 ## Hi, I'm Damini 👋
 
-I studied physics because I wanted to know how things really work. Now I use data to ask the same questions about energy: how it's made, how it's priced and where it's wasted.
+After a master's in physics and years of teaching, I'm now learning Python and data analysis, one project at a time.
 
 I taught physics and maths for four years, so I care about explaining results clearly, not just getting them.
 
