@@ -1,37 +1,38 @@
-## Hi, I'm Damini 👋
+# Hi, I'm Damini Rawat 👋
 
-After a master's in physics and years of teaching, I'm now learning Python and data analysis, one project at a time.
+I am a learner building skills in **Python, Tableau, and Excel** and applying them to data analysis and visualization projects.
 
-I taught physics and maths for four years, so I care about explaining results clearly, not just getting them.
+## 🌱 Currently Learning
+- Python for data analysis
+- Tableau dashboards
+- Excel formulas and data analysis
+- Data cleaning and visualization
 
-📍 Boston, MA · Open to data, research and energy analyst roles
+## 🛠️ Tools
+- **Languages:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib
+- **Visualization:** Tableau
+- **Spreadsheets:** Microsoft Excel
 
+## 📊 Projects
 
+### Project Name
+A short description of the dataset, objective, and insight discovered.
 
-### 🔧 What I work with
+- **Tools:** Python, Excel
+- **Skills used:** Data cleaning, analysis, visualization
+- **Repository:** [View project](https://github.com/DaminiRawat/-Python-Practice)
 
-**Analysis:** Python (pandas, NumPy, matplotlib) · Excel · Tableau  
-**Topics:** power markets · electricity demand · energy unit economics · decarbonization  
-**Background:** M.Sc. Physics (thermodynamics, statistical mechanics, computational physics)
+### Tableau Dashboard
+A short description of the dashboard and the questions it answers.
 
+- **Tool:** Tableau
+- **Skills used:** Charts, filters, dashboards
+- **Dashboard:** [View dashboard](dashboard-link)
 
+## 🎯 My Goal
+To develop practical data analysis skills and build a portfolio of projects using Python, Tableau, and Excel.
 
-### 📂 Projects
-
-| Project | What it does | Tools |
-|---|---|---|
-| [Energy Economics Toolkit](https://github.com/DaminiRawat/energy-economics-toolkit) | Python functions for energy unit conversions (bbl↔L, MMBtu↔MWh, therms↔kWh) and commodity price summaries | Python |
-| [New England Power Demand](https://github.com/DaminiRawat/new-england-power-demand) | How temperature drives electricity demand and prices in ISO New England *(in progress)* | Python, pandas, Tableau |
-| [Least-Cost Power Mix](https://github.com/DaminiRawat/least-cost-power-mix) | A small model of the cheapest mix of solar, wind, gas and batteries *(planned)* | Python, PyPSA |
-
-
-
-### 🌱 Currently learning
-
-Building cleaner data pipelines in pandas, and power-system modeling with PyPSA.
-
-
-
-### 📫 Get in touch
-
-📧 damini.physics@gmail.com
+## 📫 Connect
+- LinkedIn: [Your LinkedIn profile](https://www.linkedin.com/in/damini-rawat-physics/)
+- Email: [My email](damini.physics@gmail.com)
