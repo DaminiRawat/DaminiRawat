@@ -34,5 +34,5 @@ A short description of the dashboard and the questions it answers.
 To develop practical data analysis skills and build a portfolio of projects using Python, Tableau, and Excel.
 
 ## 📫 Connect
-- LinkedIn: [Your LinkedIn profile](https://www.linkedin.com/in/damini-rawat-physics/)
+- LinkedIn: [LinkedIn profile](https://www.linkedin.com/in/damini-rawat-physics/)
 - Email: [My email](damini.physics@gmail.com)
