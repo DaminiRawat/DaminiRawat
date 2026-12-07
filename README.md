@@ -1,4 +1,4 @@
-# Hi, I'm Damini Rawat 👋
+# Hi, I'm Damini👋
 
 I am a learner building skills in **Python, Tableau, and Excel** and applying them to data analysis and visualization projects.
 
